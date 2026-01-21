@@ -2,7 +2,7 @@
 
 Demonstration code of decentralized Gaussian process training [1,2] and prediction [3,4]. For further details check the paper for decentralized GP training [here](https://www.georgekontoudis.com/publications/Access24_Kontoudis_DecentralizedGPTraining.pdf) and prediction [here](https://www.georgekontoudis.com/publications/TMLCN25_Kontoudis_DecentralizedGPPrediction.pdf). A presentation of the decentralized GP training paper can be found [here](https://youtu.be/8Tz8ande5Gk?si=6xbKSXk0W6og94Ww) and prediction [here](https://youtu.be/kVnQ0uNy-sY).
 
-## Contents
+## Content
 
 The code implements:
 * Centralized Generalized Analytical Proximal GP Training (gapx-GP) [1]
